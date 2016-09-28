@@ -3,7 +3,7 @@ PyCrypter is an open-source python based encrypter. I have designed this as a ch
 
 
 #Index
-1   [[Usage of PyCrypter|https://github.com/Bluestormy/Python/wiki#usage]]
+1   [[Usage of PyCrypter|https://github.com/Bluestormy/Python/wiki#usage of pycrypter]]
 
 1.1 [[Preface|https://github.com/Bluestormy/Python/wiki#preface]]
 
