@@ -2,7 +2,7 @@
 
 ##Wikis
 
-1 [PyCrypter](https://github.com/Bluestormy/Python/wiki/Home---PyCrypter)
+1 [PyCrypter](https://github.com/Bluestormy/Python/wiki)
 
 ##Knawledge
 
